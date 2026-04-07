@@ -77,9 +77,9 @@ StandardScaler → LogisticRegression(max_iter=1000)
 
 ```
 📦 iris-ml-comparison
- ┣ 📓 iris_ml_comparison.ipynb   # Full notebook with all 3 pipelines + comparison
- ┣ 📄 Iris.csv                   # Dataset
- ┗ 📄 README.md                  # This file
+ ┣ 📓 iris_ml_comparison.ipynb   
+ ┣ 📄 Iris.csv                   
+ ┗ 📄 README.md                  
 ```
 
 ---
